@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "binmatic construction",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501
+	}
+}
